@@ -1,0 +1,16 @@
+name: brevitas-cpu
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pip
+  - pip:
+      - brevitas
+      - matplotlib
+      - numpy
+      - tqdm
+      - jupyter
